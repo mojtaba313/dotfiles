@@ -39,7 +39,7 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
 
 # --- pnpm ---
-export PNPM_HOME="/home/mojtaba/.local/share/pnpm:/home/mojtaba/.local/share/pnpm/bin"
+export PNPM_HOME="/home/mojtaba/.local/share/pnpm"
 case ":$PATH:" in
   *":$PNPM_HOME:"*) ;;
   *) export PATH="$PNPM_HOME:$PATH" ;;
