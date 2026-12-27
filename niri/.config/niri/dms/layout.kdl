@@ -36,3 +36,8 @@ window-rule {
         xray false
     }
 }
+
+layer-rule {
+    match namespace="^dms:notification-popup$"
+    block-out-from "screencast"
+}

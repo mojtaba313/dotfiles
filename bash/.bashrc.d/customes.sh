@@ -48,6 +48,9 @@ esac
 # --- pipx / local bin ---
 export PATH="$PATH:/home/mojtaba/.local/bin"
 
+# --- rive ---
+export PATH="$PATH:/home/mojtaba/.rive/bin"
+
 # --- opencode ---
 alias open=opencode
 

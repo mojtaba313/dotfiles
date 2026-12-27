@@ -276,3 +276,29 @@ include optional=true "dms/binds.kdl"
 include optional=true "dms/outputs.kdl"
 include optional=true "dms/cursor.kdl"
 include optional=true "dms/input.kdl"
+
+layer-rule {
+    match namespace="^wallpaper-overview$"
+    place-within-backdrop true
+}
+
+// Yavar personal assistant
+spawn-at-startup "python3" "/home/mojtaba/Desktop/projects/ai/yavar/yavar.py"
+
+// Toggle Yavar
+binds {
+    Mod+Y hotkey-overlay-title="Toggle Yavar" { spawn "gtk-launch" "yavar"; }
+}
+
+window-rule {
+    match app-id=r#"yavar"#
+    open-floating true
+    default-column-width { fixed 470; }
+    default-window-height { fixed 1030; }
+    default-floating-position x=0 y=0 relative-to="right"
+    geometry-corner-radius 0
+    clip-to-geometry true
+    focus-ring { width 0; }
+    border { width 0; }
+}
+include "dms/animations.kdl"
